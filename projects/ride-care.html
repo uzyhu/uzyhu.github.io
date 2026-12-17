@@ -54,6 +54,10 @@
             <p>두 달 남짓 동안 서버 커밋 260여 개, 도메인 모듈 14개, 서버 테스트 300개 이상. dev 환경에서 실기기로 돌려 보는 단계</p>
           </div>
           <div class="kpi-card">
+            <h3>비교 대신 추천</h3>
+            <p>멤버십 카드를 나열하던 화면을 "차를 어떻게 타세요?"라는 질문 하나로 바꿔, 맞는 상품 하나를 먼저 보여 준다</p>
+          </div>
+          <div class="kpi-card">
             <h3>계정은 한 사람에 하나</h3>
             <p>본인인증으로 같은 사람임이 확인되면 묻지 않고 기존 계정에 합치고, 합친 뒤에 알린다</p>
           </div>
@@ -70,6 +74,10 @@
             <p>어드민에서 정한 정비 단계가 기사의 체크리스트가 되고, 사진이 필요한 단계를 다 찍어야 완료. 그 사진이 고객 앱의 정비 기록이 된다</p>
           </div>
           <div class="kpi-card">
+            <h3>추가 정비는 고객이 승인해야 시작</h3>
+            <p>현장에서 추가 작업이 생기면 기사가 금액을 보내고, 고객이 30분 안에 앱에서 승인 · 결제한 뒤에만 작업한다</p>
+          </div>
+          <div class="kpi-card">
             <h3>로컬에선 안 보이던 장애를 테스트로 고정</h3>
             <p>본인인증 전부 거절, 운영 환경에서만 나는 로그아웃 오류. 원인을 찾은 뒤 같은 실수가 다시 통과하지 못하게 테스트로 막았다</p>
           </div>
@@ -81,7 +89,7 @@
         <h2><span class="num">01</span>시작 — 정한 상품을 실제로 팔 수 있게</h2>
         <p>
           상품 기획 도구로 정비 멤버십의 구성과 가격을 정하고 나니, 다음 질문은 <strong>고객이 이걸 어떻게 사고 쓰게 할 것인가</strong>였습니다.
-          고객은 앱에서 내 차를 고르고 멤버십이나 단건 정비를 예약합니다. 운영 매니저는 어드민에서 예약을 확정하고 상담에 답합니다.
+          고객은 앱에서 내 차를 고르고 멤버십을 구독하고, 방문 정비를 예약합니다. 운영 매니저는 어드민에서 예약을 확정하고 상담에 답합니다.
           둘 다 같은 서버의 상품, 가격, 회원 데이터를 봐야 했기 때문에 세 가지를 한 번에 설계했습니다.
         </p>
         <p>
@@ -92,98 +100,97 @@
 
       <!-- ============ 2. 고객 앱 ============ -->
       <section>
-        <h2><span class="num">02</span>고객 앱 — 내 차 기준으로 가격을 보여 준다</h2>
+        <h2><span class="num">02</span>고객 앱 — 비교시키지 않고 골라 준다</h2>
         <p>
-          정비 가격은 차종마다 다릅니다. 그래서 앱은 <strong>내 차를 먼저 고르게 하고</strong>, 이후 모든 상품과 예약 화면의 가격을 그 차 기준으로 보여 줍니다.
-          홈에는 내 차와 정비 멤버십만 크게 두어, 처음 들어온 사람이 무엇부터 누를지 고민하지 않게 했습니다.
+          처음에는 멤버십을 카드 목록으로 나열했습니다. 그런데 이름과 방문 횟수만 다른 카드가 이어져, 무엇이 내게 맞는지는 고객이 직접 비교해야 했습니다.
+          그래서 <strong>"차를 어떻게 타세요?"를 먼저 묻고</strong>, 고른 답(가끔 타요 · 매일 출퇴근해요 · 업무용 차예요)에 맞는 멤버십 하나를 크게 보여 주도록 바꿨습니다. 나머지는 아래에 짧게 둡니다.
+        </p>
+        <p>
+          정비 가격은 차종마다 다르기 때문에, 모든 가격은 고객이 고른 차를 기준으로 보여 줍니다.
         </p>
         <div class="fig-grid-4">
           <figure>
-            <a href="../assets/ride-care/01-home.png" target="_blank"><img src="../assets/ride-care/01-home.png" alt="앱 홈 — 정비 멤버십과 내 차" loading="lazy" /></a>
-            <figcaption>홈</figcaption>
+            <a href="../assets/ride-care/01-home.png" target="_blank"><img src="../assets/ride-care/01-home.png" alt="앱 홈 — 진행 중인 정비와 단계" loading="lazy" /></a>
+            <figcaption>홈 — 지금 정비가 어디까지 왔는지</figcaption>
           </figure>
           <figure>
-            <a href="../assets/ride-care/04-car-select.png" target="_blank"><img src="../assets/ride-care/04-car-select.png" alt="내 차 선택 — 제조사별" loading="lazy" /></a>
-            <figcaption>내 차 선택</figcaption>
+            <a href="../assets/ride-care/02-membership.png" target="_blank"><img src="../assets/ride-care/02-membership.png" alt="상품 — 차를 어떻게 타는지 고르면 멤버십 추천" loading="lazy" /></a>
+            <figcaption>상품 — 타는 방식으로 추천</figcaption>
           </figure>
           <figure>
-            <a href="../assets/ride-care/02-membership.png" target="_blank"><img src="../assets/ride-care/02-membership.png" alt="멤버십 상품 목록 — 차종 기준 월 요금" loading="lazy" /></a>
-            <figcaption>멤버십 상품</figcaption>
+            <a href="../assets/ride-care/03-plan-detail.png" target="_blank"><img src="../assets/ride-care/03-plan-detail.png" alt="상품 상세 — 12개월 방문 주기와 항목별 교체 횟수" loading="lazy" /></a>
+            <figcaption>상품 상세 — 1년 동안 받는 것</figcaption>
           </figure>
           <figure>
             <a href="../assets/ride-care/05-booking.png" target="_blank"><img src="../assets/ride-care/05-booking.png" alt="방문 정비 예약 — 주소, 희망 날짜, 차 증상" loading="lazy" /></a>
-            <figcaption>정비 예약</figcaption>
+            <figcaption>방문 예약</figcaption>
           </figure>
         </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">금액 · 주소 블러 처리</p>
+        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">금액 블러 처리</p>
         <ul>
-          <li><strong>예약은 단계가 열리는 순서대로</strong> — 받을 정비, 내 차, 주소를 정해야 날짜를 고를 수 있다. 출장비는 주소가 정해질 때 한 번만 붙고, 예상 금액이 아래에 계속 보인다</li>
-          <li><strong>구독 방문은 따로 결제하지 않는다</strong> — 구독 차량의 방문 예약 첫 화면에 "구독에 포함돼 따로 결제하지 않아요"를 적었다. 단건 정비는 현장에서 결제하고, 금액은 요청 때 굳힌 값으로 남긴다</li>
+          <li><strong>홈은 지금 상태부터</strong> — 정비가 진행 중이면 접수 → 확정 → 정비 중 → 완료 가운데 어디인지 홈에서 바로 보인다</li>
+          <li><strong>1년을 그림으로</strong> — 상품 상세에서 12개월 중 언제 방문하는지, 항목마다 몇 번 교체하는지 보여 준다. 항목을 누르면 무엇이 좋고 어떻게 진행되는지 설명이 나온다</li>
+          <li><strong>예약은 단계가 열리는 순서대로</strong> — 주소를 정해야 날짜를 고를 수 있다. 구독에 포함된 방문이라 첫 화면에 "따로 결제하지 않아요"를 적었다</li>
         </ul>
       </section>
 
       <!-- ============ 3. 어드민 ============ -->
       <section>
-        <h2><span class="num">03</span>어드민 — 들어오자마자 할 일이 보이게</h2>
+        <h2><span class="num">03</span>어드민 — 할 일이 먼저 보이고, 실수는 확정 전에 막는다</h2>
         <p>
-          운영 매니저가 어드민을 열었을 때 가장 먼저 알아야 하는 건 <strong>지금 처리해야 할 일</strong>입니다.
-          홈 맨 위에 확정을 기다리는 예약 수를 띄우고, 오늘과 내일 방문, 진행 중인 상담, 신규 회원을 옆에 모았습니다.
-          새 상담이 들어오면 화면 구석에 알림이 뜹니다.
+          운영 매니저가 가장 먼저 알아야 하는 건 <strong>지금 처리해야 할 일</strong>입니다.
+          어느 화면에 있든 오른쪽 위 알림을 열면 확정을 기다리는 방문이 맨 위에 나오고, 그 아래에 새 구독 신청, 방문 요청, 1:1 상담이 시간순으로 쌓입니다.
         </p>
         <figure class="breakout">
-          <a href="../assets/ride-care/admin-17-home-visit.png" target="_blank">
-            <img src="../assets/ride-care/admin-17-home-visit.png" alt="어드민 홈 — 지금 처리할 일과 내일 방문 일정" loading="lazy" />
+          <a href="../assets/ride-care/admin-25-alerts.png" target="_blank">
+            <img src="../assets/ride-care/admin-25-alerts.png" alt="어드민 알림 — 지금 처리할 일과 최근 알림" loading="lazy" />
           </a>
-          <figcaption>어드민 홈 — 확정할 예약과, 고객이 아직 확인하지 않은 내일 방문이 할 일로 올라온다 (주소 블러 처리)</figcaption>
+          <figcaption>어드민 알림 — "지금 처리할 일"을 최근 알림과 나눠 맨 위에 둔다 (주소 · 연락처 블러 처리)</figcaption>
         </figure>
         <p>
-          예약은 매니저가 방문 시각을 정해 확정해야 끝납니다. 확정하면 고객에게 알림이 가고, 고객은 앱에서 <strong>"일정 확인했어요"</strong>를 눌러 답합니다.
-          방문 전날까지 고객이 확인하지 않으면 어드민 할 일에 "출발 전에 전화로 확인하세요"가 뜹니다.
-          기사가 헛걸음하는 일을 막으려고, 확인이 안 된 방문은 사람이 한 번 더 챙기게 했습니다.
+          방문은 매니저가 시각을 정해 확정합니다. 확정 창에는 고객이 희망한 날짜와 시간대를 표시하고, <strong>다른 시각을 고르면 "통화로 조율했는지 확인하세요"라고 경고</strong>합니다.
+          전화로 조율해 바꾸는 경우도 있으니 막지는 않고, 실수로 바꾸는 것만 걸러 냅니다. 담당 기사도 이 창에서 정합니다. 정하지 않으면 어떤 기사에게도 보이지 않는다는 것도 바로 옆에 적었습니다.
+        </p>
+        <figure class="breakout">
+          <a href="../assets/ride-care/admin-23-visit-confirm.png" target="_blank">
+            <img src="../assets/ride-care/admin-23-visit-confirm.png" alt="예약 확정 창 — 고객 희망과 다른 시각 경고, 담당 기사" loading="lazy" />
+          </a>
+          <figcaption>예약 확정 — 고객 희망(18일 오전)과 다른 시각을 고르면 노란 경고가 뜬다</figcaption>
+        </figure>
+        <p>
+          확정하면 고객에게 알림이 가고, 고객은 앱에서 <strong>"일정 확인했어요"</strong>를 눌러 답합니다.
+          답이 없으면 어드민에 "고객 미확인 — 출발 전에 전화하세요"가 남습니다. 기사가 헛걸음하는 일을 막으려고, 확인이 안 된 방문은 사람이 한 번 더 챙기게 했습니다.
         </p>
         <div class="fig-grid-4" style="grid-template-columns: repeat(3, minmax(0, 240px)); justify-content: center;">
           <figure>
-            <a href="../assets/ride-care/06-booking-detail.png" target="_blank"><img src="../assets/ride-care/06-booking-detail.png" alt="예약 상세 — 확정 대기, 희망 일정과 결제 정보" loading="lazy" /></a>
+            <a href="../assets/ride-care/06-booking-detail.png" target="_blank"><img src="../assets/ride-care/06-booking-detail.png" alt="예약 상세 — 확정 대기, 희망 일정" loading="lazy" /></a>
             <figcaption>확정 전 — 희망 일정만</figcaption>
           </figure>
           <figure>
-            <a href="../assets/ride-care/17-booking-confirmed.png" target="_blank"><img src="../assets/ride-care/17-booking-confirmed.png" alt="예약 상세 — 예약 확정, 일정 확인 버튼" loading="lazy" /></a>
+            <a href="../assets/ride-care/17-booking-confirmed.png" target="_blank"><img src="../assets/ride-care/17-booking-confirmed.png" alt="예약 상세 — 예약 확정, 일정 확인 완료" loading="lazy" /></a>
             <figcaption>확정 후 — 고객이 일정을 확인</figcaption>
           </figure>
           <figure>
-            <a href="../assets/ride-care/18-booking-canceled.png" target="_blank"><img src="../assets/ride-care/18-booking-canceled.png" alt="예약 상세 — 취소된 예약" loading="lazy" /></a>
-            <figcaption>취소 — 상태가 카드 색으로 바로 보인다</figcaption>
+            <a href="../assets/ride-care/26-booking-list.png" target="_blank"><img src="../assets/ride-care/26-booking-list.png" alt="내 예약 — 상태별 목록" loading="lazy" /></a>
+            <figcaption>내 예약 — 상태별로 모아 보기</figcaption>
           </figure>
         </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">주소 · 금액 블러 처리</p>
+        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">주소 블러 처리</p>
         <figure class="breakout">
-          <a href="../assets/ride-care/admin-12-home-new-consult.png" target="_blank">
-            <img src="../assets/ride-care/admin-12-home-new-consult.png" alt="어드민 홈 — 새 1:1 상담 알림" loading="lazy" />
+          <a href="../assets/ride-care/admin-22-visit-confirmed.png" target="_blank">
+            <img src="../assets/ride-care/admin-22-visit-confirmed.png" alt="어드민 방문 상세 — 고객 확인됨, 담당 기사" loading="lazy" />
           </a>
-          <figcaption>새 1:1 상담이 들어오면 오른쪽 아래에 알림이 뜬다</figcaption>
-        </figure>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-02-booking.png" target="_blank">
-            <img src="../assets/ride-care/admin-02-booking.png" alt="단건 예약 상세 — 방문 정보, 고객, 금액, 확정과 거절" loading="lazy" />
-          </a>
-          <figcaption>단건 예약 — 목록에서 고르면 방문, 고객, 금액이 위 카드 세 장에 모인다. 확정하면 고객에게 방문 시각 알림이 간다 (주소 · 연락처 · 금액 블러 처리)</figcaption>
-        </figure>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-18-booking-done.png" target="_blank">
-            <img src="../assets/ride-care/admin-18-booking-done.png" alt="완료된 단건 예약 — 정비 기록, 담당자, 확정·완료 시각" loading="lazy" />
-          </a>
-          <figcaption>완료된 예약 — 담당자와 확정·완료 시각이 남고, 맨 위에서 기사 화면의 정비 기록으로 이어진다 (주소 · 연락처 · 금액 블러 처리)</figcaption>
+          <figcaption>방문 상세 — 고객이 확인하면 "고객 확인됨"과 시각이 남는다 (주소 · 연락처 블러 처리)</figcaption>
         </figure>
         <p>
-          가격의 바탕이 되는 단가도 어드민에서 관리합니다. 지역 단가는 <strong>직접 넣은 값만 저장하고, 비어 있으면 상위 지역 값을 따르게</strong> 했습니다.
-          전국 값 하나만 바꿔도 따로 정하지 않은 지역이 모두 따라오고, 화면에는 어디서 물려받은 값인지 함께 보입니다.
+          가격의 바탕이 되는 원가는 차종, 부품, 지역으로 흩어져 있던 메뉴를 <strong>"원가 관리" 하나로 합쳤습니다</strong>. 차종별 값은 비워 두면 전 차종 공통 값을, 지역 단가는 상위 지역 값을 따릅니다.
           원가가 없는 차종은 0원으로 계산하지 않고 가격에서 빼서, 원가 누락이 싼 가격으로 새어 나가지 않게 했습니다.
         </p>
         <figure class="breakout">
-          <a href="../assets/ride-care/admin-04-region-cost.png" target="_blank">
-            <img src="../assets/ride-care/admin-04-region-cost.png" alt="지역 단가 — 상위 지역 값 상속" loading="lazy" />
+          <a href="../assets/ride-care/admin-24-cost-by-car.png" target="_blank">
+            <img src="../assets/ride-care/admin-24-cost-by-car.png" alt="원가 관리 — 차종별 항목 원가" loading="lazy" />
           </a>
-          <figcaption>단가 기준 · 지역 — 비어 있는 지역은 전국 값을 따른다 (단가 블러 처리)</figcaption>
+          <figcaption>원가 관리 · 차종 — 부품으로 계산하거나 직접 넣고, 비우면 공통 값을 따른다 (원가 블러 처리)</figcaption>
         </figure>
       </section>
 
@@ -197,7 +204,7 @@
         <ul>
           <li><strong>신청</strong> — 고객은 회사명과 차량 번호만 적습니다. 신청 화면 맨 위에 앞으로 거칠 네 단계(신청 → 법인 확인·승인 → 카드 등록·첫 결제 → 이용 시작)를 먼저 보여 줍니다</li>
           <li><strong>승인</strong> — 매니저가 법인 명단과 전화로 확인한 뒤 승인합니다. 승인하면 고객에게 알림이 가고, 고객이 14일 안에 카드를 등록해 첫 결제를 해야 구독이 시작됩니다. 같은 차를 다시 신청하면 승인 없이 바로 결제 대기로 갑니다</li>
-          <li><strong>첫 결제와 정기 결제</strong> — 첫 결제가 되면 "구독이 시작됐어요" 알림과 함께 다음 결제일을 알려 주고, 그다음부터는 등록한 카드로 매달 자동 결제됩니다. 구독 화면에는 지금 잡을 수 있는 방문 횟수가 함께 보입니다</li>
+          <li><strong>첫 결제와 정기 결제</strong> — 첫 결제가 되면 "구독이 시작됐어요" 알림과 함께 다음 결제일을 알려 주고, 그다음부터는 등록한 카드로 매달 자동 결제됩니다. 구독 화면에는 지금 잡을 수 있는 방문과 항목별로 남은 교체 횟수가 함께 보입니다</li>
           <li><strong>청약철회와 해지</strong> — 시작 후 7일 안이고 방문 정비를 받기 전이면 전액 돌려줍니다. 구독 화면에 철회할 수 있는 마감일을 날짜로 적어 두고, 해지는 따로 둡니다</li>
         </ul>
         <div class="fig-grid-4">
@@ -206,12 +213,12 @@
             <figcaption>신청 — 네 단계를 먼저 보여 준다</figcaption>
           </figure>
           <figure>
-            <a href="../assets/ride-care/20-sub-waiting.png" target="_blank"><img src="../assets/ride-care/20-sub-waiting.png" alt="구독 상세 — 승인 대기" loading="lazy" /></a>
-            <figcaption>승인 대기 — 지금 몇 번째 단계인지</figcaption>
+            <a href="../assets/ride-care/30-sub-pay.png" target="_blank"><img src="../assets/ride-care/30-sub-pay.png" alt="구독 상세 — 결제 대기, 카드 선택" loading="lazy" /></a>
+            <figcaption>승인 후 — 카드를 골라 첫 결제</figcaption>
           </figure>
           <figure>
             <a href="../assets/ride-care/21-sub-started.png" target="_blank"><img src="../assets/ride-care/21-sub-started.png" alt="첫 결제 후 구독 시작 알림과 방문 예약" loading="lazy" /></a>
-            <figcaption>첫 결제 — 시작 알림, 다음 결제일</figcaption>
+            <figcaption>이용 중 — 다음 결제일, 남은 교체</figcaption>
           </figure>
           <figure>
             <a href="../assets/ride-care/22-sub-payments.png" target="_blank"><img src="../assets/ride-care/22-sub-payments.png" alt="결제 내역, 청약철회 마감일, 구독 해지" loading="lazy" /></a>
@@ -231,9 +238,9 @@
         </figure>
         <figure class="breakout">
           <a href="../assets/ride-care/admin-20-sub-payments.png" target="_blank">
-            <img src="../assets/ride-care/admin-20-sub-payments.png" alt="어드민 구독 상세 — 진행 이력과 결제 회차, 환불 기록" loading="lazy" />
+            <img src="../assets/ride-care/admin-20-sub-payments.png" alt="어드민 구독 상세 — 진행 이력과 결제 회차" loading="lazy" />
           </a>
-          <figcaption>구독 상세 — 신청 · 승인 · 이용 기간과 결제 회차. 환불은 처리한 사람, 시각, 사유가 함께 남는다 (테스트 데이터, 연락처 · 금액 · 카드 블러 처리)</figcaption>
+          <figcaption>구독 상세 — 신청 · 승인 · 이용 기간 · 다음 결제일과 결제 회차. 추가 정비 결제는 옆 탭에 따로 모인다 (테스트 데이터, 연락처 · 금액 · 카드 블러 처리)</figcaption>
         </figure>
       </section>
 
@@ -246,7 +253,9 @@
         </p>
         <ul>
           <li><strong>정비 매뉴얼</strong> — 공통 시작, 정비 항목별 단계, 공통 마무리로 나눕니다. 예약에 든 항목의 단계만 공통 시작과 마무리 사이에 들어갑니다. 단계마다 기사용 안내(어드민에만 보임)와 고객용 설명(고객 앱에 보임)을 따로 쓰고, 사진이 꼭 필요한 단계를 표시합니다</li>
-          <li><strong>기사 화면</strong> — "도착"은 방문 당일에만 누를 수 있고, 정비를 시작하면 단계가 순서대로 열립니다. 사진이 필요한 단계가 남아 있으면 "정비 완료"를 누를 수 없고, 몇 개가 남았는지 아래에 보여 줍니다</li>
+          <li><strong>사진은 몰아서 올리고 나중에 분류</strong> — 작업 중에는 단계마다 화면을 오갈 여유가 없습니다. 한꺼번에 올린 뒤 사진을 보며 단계를 누르면 붙고 바로 다음 장으로 넘어갑니다</li>
+          <li><strong>빠뜨리면 완료할 수 없다</strong> — 필요한 사진이 없거나 부품을 교체했는지 고르지 않으면 "정비 완료"가 열리지 않고, 몇 개가 남았는지 아래에 보입니다. 끝내기 전에 고객에게 보일 화면도 미리 볼 수 있습니다</li>
+          <li><strong>고객 부재</strong> — 도착하고 15분이 지나고, 전화를 2번 이상 한 다음에만 누를 수 있습니다. 부재 처리가 다툼이 되지 않도록 조건을 화면이 대신 지킵니다</li>
           <li><strong>고객 앱</strong> — 정비가 끝나면 단계마다 찍은 사진과 고객용 설명이 시간순 기록으로 남습니다. 단계에 붙이지 않은 사진은 "그 밖의 사진 · 동영상"으로 따로 보입니다</li>
         </ul>
         <figure class="breakout">
@@ -255,21 +264,46 @@
           </a>
           <figcaption>정비 매뉴얼 — 단계마다 기사용 안내와 고객용 설명을 나눠 쓰고, 사진이 필요한 단계를 정한다</figcaption>
         </figure>
-        <div class="fig-grid-4" style="grid-template-columns: 1.35fr 1.35fr 1fr; align-items: start;">
+        <div class="fig-grid-4" style="grid-template-columns: 1.6fr 1.35fr 1fr; align-items: start;">
           <figure>
-            <a href="../assets/ride-care/24-tech-start.png" target="_blank"><img src="../assets/ride-care/24-tech-start.png" alt="기사 화면 — 도착과 정비 시작" loading="lazy" /></a>
-            <figcaption>기사 화면 — 도착, 정비 시작</figcaption>
+            <a href="../assets/ride-care/24-tech-start.png" target="_blank"><img src="../assets/ride-care/24-tech-start.png" alt="기사 화면 — 도착 후 고객 부재 조건" loading="lazy" /></a>
+            <figcaption>기사 화면 — 도착, 고객 부재 조건</figcaption>
           </figure>
           <figure>
-            <a href="../assets/ride-care/25-tech-steps.png" target="_blank"><img src="../assets/ride-care/25-tech-steps.png" alt="기사 화면 — 단계별 사진, 남은 단계 수" loading="lazy" /></a>
-            <figcaption>단계별 사진 — 다 찍어야 완료</figcaption>
+            <a href="../assets/ride-care/25-tech-steps.png" target="_blank"><img src="../assets/ride-care/25-tech-steps.png" alt="기사 화면 — 사진을 단계에 분류" loading="lazy" /></a>
+            <figcaption>사진 분류 — 누르면 붙고 다음 장</figcaption>
           </figure>
           <figure>
             <a href="../assets/ride-care/23-service-record.png" target="_blank"><img src="../assets/ride-care/23-service-record.png" alt="고객 앱 정비 기록 — 단계별 사진 타임라인" loading="lazy" /></a>
             <figcaption>고객 앱 — 정비 기록</figcaption>
           </figure>
         </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">주소 · 연락처 블러 처리 · 정비 기록 사진은 예시 이미지 (Wikimedia Commons — Kevauto, CC BY-SA 4.0 / Acgskup, CC BY 4.0)</p>
+        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">주소 · 연락처 블러 처리 · 정비 사진은 AI로 만든 예시 이미지</p>
+
+        <h3>현장에서 추가로 고칠 게 생기면</h3>
+        <p>
+          구독에 없는 작업이 현장에서 나올 때가 있습니다. 말로만 합의하고 나중에 청구하면 금액을 두고 다툴 수 있어서, <strong>고객이 앱에서 승인하고 결제가 끝난 뒤에만 작업하도록</strong> 순서를 정했습니다.
+        </p>
+        <ul>
+          <li><strong>요청</strong> — 기사가 작업 이름과 금액(부품 + 공임)을 적고, 보내기 전에 한 번 더 확인합니다</li>
+          <li><strong>승인</strong> — 고객은 알림을 받고 금액과 결제될 카드를 본 뒤 승인하거나 "이번엔 안 할게요"를 누릅니다. 승인하면 구독 카드로 바로 결제됩니다</li>
+          <li><strong>시간 제한</strong> — 30분 안에 승인하지 않으면 그날은 하지 않습니다. 기사가 기약 없이 기다리지 않게 했습니다</li>
+        </ul>
+        <div class="fig-grid-4" style="grid-template-columns: 1.6fr 1fr 1.6fr; align-items: start;">
+          <figure>
+            <a href="../assets/ride-care/28-extra-request.png" target="_blank"><img src="../assets/ride-care/28-extra-request.png" alt="기사 화면 — 추가 정비 금액 확인 후 요청" loading="lazy" /></a>
+            <figcaption>① 기사 — 금액을 확인하고 요청</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/ride-care/27-extra-approve.png" target="_blank"><img src="../assets/ride-care/27-extra-approve.png" alt="고객 앱 — 추가 정비 승인과 결제" loading="lazy" /></a>
+            <figcaption>② 고객 — 남은 시간 안에 승인</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/ride-care/29-extra-waiting.png" target="_blank"><img src="../assets/ride-care/29-extra-waiting.png" alt="기사 화면 — 고객 승인 대기" loading="lazy" /></a>
+            <figcaption>③ 기사 — 승인될 때까지 대기</figcaption>
+          </figure>
+        </div>
+        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">금액 · 카드 번호 · 주소 · 연락처 블러 처리</p>
       </section>
 
       <!-- ============ 6. 계정 ============ -->
