@@ -7,7 +7,7 @@ document.querySelectorAll('.tenure[data-since]').forEach(function (el) {
 });
 // 화면 이미지가 보이기 시작하면 떠오르게
 (function () {
-  var stages = document.querySelectorAll('.stage, .time');
+  var stages = document.querySelectorAll('.stage');
   if (!('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js');
   var io = new IntersectionObserver(function (es) {
