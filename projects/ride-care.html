@@ -4,493 +4,79 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>정비 구독 서비스 | 우지후</title>
+  <meta name="description" content="정비 상품은 정했지만 팔 방법이 없었습니다. 고객이 고르고 결제하고 정비받는 데까지 전부 만들었습니다." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/style.css?v=20261124" />
+  <link rel="stylesheet" href="../assets/home.css?v=20261217i" />
 </head>
-<body>
+<body class="case t-care">
+  <div class="layout">
 
-  <header class="site-header">
-    <div class="inner">
-      <a class="logo" href="../index.html">우지후</a>
-      <nav>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="case-hero">
-    <div class="wrap">
-      <a class="back-link" href="../index.html">← 프로젝트 목록</a>
-      <div class="eyebrow">Case Study · 진행 중</div>
-      <h1>정비 구독 서비스<br />고객 앱, 어드민, 서버를 출시 직전까지</h1>
-      <p class="lede">
-        라이드가 새로 여는 B2C 정비 구독 서비스입니다. 10월에 만든 <a href="service-pricing.html" style="color: var(--accent); font-weight: 600;">정비 상품 기획 도구</a>로 무엇을 얼마에 팔지 정했고,
-        11월부터는 그 상품을 고객이 실제로 가입하고 결제하고 예약하는 앱과, 운영 매니저와 기사가 쓰는 어드민 · 현장 화면, 이 모두를 받치는 서버까지 넓혔습니다.
-        기획부터 구현까지 혼자 맡았고, 구현은 Claude Code로 했습니다.
-      </p>
-      <dl class="meta-grid">
-        <div><dt>역할</dt><dd>기획 · 디자인 · 구현 (앱 · 어드민 · 서버)</dd></div>
+    <aside>
+      <a class="back" href="../index.html#projects">← 우지후</a>
+      <h1>정비 구독 서비스</h1>
+      <div class="job">앱 · 어드민 · 서버를 혼자</div>
+      <dl class="facts">
         <div><dt>기간</dt><dd>2026.09 – 진행 중</dd></div>
-        <div><dt>사용자</dt><dd>고객 · 운영 매니저 · 기사 · 사업 책임자</dd></div>
-        <div><dt>스택</dt><dd>React Native · React · Kotlin/Spring · AWS</dd></div>
+        <div><dt>스택</dt><dd>React Native, React, Kotlin · Spring, AWS</dd></div>
+        <div><dt>규모</dt><dd>앱 화면 31개, API 265개, 서버 테스트 756개</dd></div>
+        <div><dt>지금</dt><dd>출시 직전</dd></div>
       </dl>
-    </div>
+      <nav aria-label="이 프로젝트의 내용">
+        <a href="#s1">추천</a>
+        <a href="#s2">예약 확정</a>
+        <a href="#s3">추가 정비</a>
+        <a href="#s4">계정</a>
+        <a href="#s5">점검</a>
+        <a href="#s6">그 밖에</a>
+      </nav>
+    </aside>
+
+    <main>
+      <p class="intro">고르고, 결제하고, 정비받기까지<br />앱 하나로</p>
+
+      <section class="scene" id="s1">
+        <h2>비교시키지 않고 골라 준다</h2>
+        <p class="lead">카드 세 장을 나열하니 상세까지 들어가야 장점이 보였습니다. 장점과 절약 금액을 덧붙여 봤지만 복잡해져 모두 되돌렸고, “차를 어떻게 타세요?”라고 묻고 하나만 크게 보여 주기로 했습니다.</p>
+        <div class="stage"><div class="phone"><img src="../assets/case/care-pick.jpg" width="727" height="1581" alt="타는 방식으로 멤버십을 추천하는 화면" loading="lazy" /></div><div class="phone"><img src="../assets/case/care-plan.jpg" width="727" height="1581" alt="1년 방문 주기와 포함 항목" loading="lazy" /></div></div>
+      </section>
+
+      <section class="scene" id="s2">
+        <h2>실수는 확정 전에 막는다</h2>
+        <p class="lead">매니저가 고객 희망과 다른 시각을 고르면 경고가 뜹니다. 전화로 조율해 바꿀 때도 있어서 막지는 않습니다.</p>
+        <div class="stage center"><div class="card" style="--c: 70cqw"><img src="../assets/case/care-modal.jpg" width="719" height="586" alt="예약 확정 창과 노란 경고" loading="lazy" /></div></div>
+      </section>
+
+      <section class="scene" id="s3">
+        <h2>승인하고 결제된 뒤에만 작업한다</h2>
+        <p class="lead">현장에서 고칠 게 더 나오면 고객이 30분 안에 앱에서 승인하고 결제합니다. 정비가 끝나면 단계별 사진이 기록으로 남습니다.</p>
+        <div class="stage"><div class="phone"><img src="../assets/case/care-extra.jpg" width="727" height="1581" alt="추가 정비 승인 요청" loading="lazy" /></div><div class="phone"><img src="../assets/case/care-record.jpg" width="727" height="1581" alt="단계별 정비 기록" loading="lazy" /></div></div><dl class="pick"><div><dt>안 고른 것</dt><dd>기사가 대신 승인하기. 고객이 동의한 기록이 남지 않는다</dd></div><div class="on"><dt>고른 것</dt><dd>고객이 직접 승인하는 순간 결제. 실패하면 작업하지 않아 미수금이 없다</dd></div></dl><p class="note">정비 사진은 AI로 만든 예시 이미지입니다.</p>
+      </section>
+
+      <section class="scene" id="s4">
+        <h2>고를 수 없는 건 묻지 않는다</h2>
+        <p class="lead">카카오로 가입한 사람이 애플로 다시 들어오면 계정이 둘이 됩니다. 본인인증으로 같은 사람이 확인되면 바로 합치고, 합친 뒤에 알립니다.</p>
+        <div class="stage center"><div class="card" style="--c: 50cqw"><img src="../assets/case/care-merged.jpg" width="780" height="582" alt="기존 계정과 연결했다는 안내" loading="lazy" /></div></div><dl class="pick"><div><dt>안 고른 것</dt><dd>합칠지 묻기. 본인인증이 필수라 거절하면 더 갈 곳이 없다</dd></div><div class="on"><dt>고른 것</dt><dd>먼저 합치고 알리기. 어느 수단으로 들어와도 같은 계정</dd></div></dl>
+      </section>
+
+      <section class="scene" id="s5">
+        <h2>조용히 틀리는 것부터 찾는다</h2>
+        <p class="lead">오류가 나지 않는 버그가 가장 위험했습니다. 찾아서 고치고, 다시 생기지 않게 테스트로 막았습니다.</p>
+        <div class="rows"><div class="row"><b>돈은 나갔는데 기록은 만료</b><p>고객 승인과 정비 완료가 겹치면 결제 중인 요청이 만료로 덮일 수 있었다. 예약부터 잠그고 처리하게 바꿨다.</p></div><div class="row"><b>알림이 하나도 안 쌓임</b><p>로그는 정상인데 저장은 안 되고 있었다. 이미 끝난 트랜잭션에 끼어들던 저장을 따로 열게 했다.</p></div><div class="row"><b>본인인증이 전부 거절</b><p>인증사 문제처럼 보였지만 우리 검증 코드가 값을 잘못 풀고 있었다.</p></div></div>
+      </section>
+
+      <section class="scene" id="s6">
+        <h2>함께 만든 것</h2>
+        
+        <div class="rows"><div class="row"><b>구독 결제</b><p>법인 확인과 승인, 매달 자동 결제, 7일 안 전액 환불</p></div><div class="row"><b>푸시 알림</b><p>수신 동의자만 골라낼 수 있을 때까지 광고성 알림은 서버가 거절</p></div><div class="row"><b>탈퇴</b><p>회원 정보를 맨 마지막에 지워, 중간에 실패해도 이어서 진행</p></div><div class="row"><b>1:1 상담</b><p>먼저 “맡기”를 눌러야 답할 수 있어 두 사람이 동시에 답하지 않음</p></div></div>
+      </section>
+
+      <a class="next" href="inspection-refund.html"><span>다음 프로젝트</span><b>법정검사 비용 환급</b></a>
+    </main>
+
   </div>
-
-  <article class="case">
-    <div class="wrap">
-
-      <!-- ============ 한눈에 보기 ============ -->
-      <section class="highlights">
-        <div class="section-label">핵심 내용 · 한눈에 보기</div>
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <h3>앱 · 어드민 · 서버를 한 사람이</h3>
-            <p>두 달 남짓 동안 서버 커밋 260여 개, 도메인 모듈 14개, 서버 테스트 300개 이상. dev 환경에서 실기기로 돌려 보는 단계</p>
-          </div>
-          <div class="kpi-card">
-            <h3>비교 대신 추천</h3>
-            <p>멤버십 카드를 나열하던 화면을 "차를 어떻게 타세요?"라는 질문 하나로 바꿔, 맞는 상품 하나를 먼저 보여 준다</p>
-          </div>
-          <div class="kpi-card">
-            <h3>계정은 한 사람에 하나</h3>
-            <p>본인인증으로 같은 사람임이 확인되면 묻지 않고 기존 계정에 합치고, 합친 뒤에 알린다</p>
-          </div>
-          <div class="kpi-card">
-            <h3>광고성 푸시는 서버가 거절</h3>
-            <p>마케팅 수신 동의자만 골라낼 수 있기 전까지는 "조심해서 쓰자" 대신 아예 보낼 수 없게 막았다</p>
-          </div>
-          <div class="kpi-card">
-            <h3>카드 정기 결제 구독</h3>
-            <p>신청 → 법인 확인 · 승인 → 카드 등록 · 첫 결제 → 매달 자동 결제. 결제 회차마다 시도 · 실패 사유 · 환불 이력을 남기고, 7일 청약철회와 해지까지</p>
-          </div>
-          <div class="kpi-card">
-            <h3>매뉴얼 한 벌이 기사 화면과 고객 기록으로</h3>
-            <p>어드민에서 정한 정비 단계가 기사의 체크리스트가 되고, 사진이 필요한 단계를 다 찍어야 완료. 그 사진이 고객 앱의 정비 기록이 된다</p>
-          </div>
-          <div class="kpi-card">
-            <h3>추가 정비는 고객이 승인해야 시작</h3>
-            <p>현장에서 추가 작업이 생기면 기사가 금액을 보내고, 고객이 30분 안에 앱에서 승인 · 결제한 뒤에만 작업한다</p>
-          </div>
-          <div class="kpi-card">
-            <h3>로컬에선 안 보이던 장애를 테스트로 고정</h3>
-            <p>본인인증 전부 거절, 운영 환경에서만 나는 로그아웃 오류. 원인을 찾은 뒤 같은 실수가 다시 통과하지 못하게 테스트로 막았다</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ 1. 시작 ============ -->
-      <section>
-        <h2><span class="num">01</span>시작 — 정한 상품을 실제로 팔 수 있게</h2>
-        <p>
-          상품 기획 도구로 정비 멤버십의 구성과 가격을 정하고 나니, 다음 질문은 <strong>고객이 이걸 어떻게 사고 쓰게 할 것인가</strong>였습니다.
-          고객은 앱에서 내 차를 고르고 멤버십을 구독하고, 방문 정비를 예약합니다. 운영 매니저는 어드민에서 예약을 확정하고 상담에 답합니다.
-          둘 다 같은 서버의 상품, 가격, 회원 데이터를 봐야 했기 때문에 세 가지를 한 번에 설계했습니다.
-        </p>
-        <p>
-          서버까지 직접 맡았습니다. 구현은 Claude Code로 했지만, 정책을 정하고 선택지를 비교하는 일은 제가 했습니다.
-          사업 판단이 필요한 지점은 선택지와 장단점을 정리해 사업 책임자에게 물었습니다.
-        </p>
-      </section>
-
-      <!-- ============ 2. 고객 앱 ============ -->
-      <section>
-        <h2><span class="num">02</span>고객 앱 — 비교시키지 않고 골라 준다</h2>
-        <p>
-          처음에는 멤버십을 카드 목록으로 나열했습니다. 그런데 이름과 방문 횟수만 다른 카드가 이어져, 무엇이 내게 맞는지는 고객이 직접 비교해야 했습니다.
-          그래서 <strong>"차를 어떻게 타세요?"를 먼저 묻고</strong>, 고른 답(가끔 타요 · 매일 출퇴근해요 · 업무용 차예요)에 맞는 멤버십 하나를 크게 보여 주도록 바꿨습니다. 나머지는 아래에 짧게 둡니다.
-        </p>
-        <p>
-          정비 가격은 차종마다 다르기 때문에, 모든 가격은 고객이 고른 차를 기준으로 보여 줍니다.
-        </p>
-        <div class="fig-grid-4">
-          <figure>
-            <a href="../assets/ride-care/01-home.png" target="_blank"><img src="../assets/ride-care/01-home.png" alt="앱 홈 — 진행 중인 정비와 단계" loading="lazy" /></a>
-            <figcaption>홈 — 지금 정비가 어디까지 왔는지</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/02-membership.png" target="_blank"><img src="../assets/ride-care/02-membership.png" alt="상품 — 차를 어떻게 타는지 고르면 멤버십 추천" loading="lazy" /></a>
-            <figcaption>상품 — 타는 방식으로 추천</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/03-plan-detail.png" target="_blank"><img src="../assets/ride-care/03-plan-detail.png" alt="상품 상세 — 12개월 방문 주기와 항목별 교체 횟수" loading="lazy" /></a>
-            <figcaption>상품 상세 — 1년 동안 받는 것</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/05-booking.png" target="_blank"><img src="../assets/ride-care/05-booking.png" alt="방문 정비 예약 — 주소, 희망 날짜, 차 증상" loading="lazy" /></a>
-            <figcaption>방문 예약</figcaption>
-          </figure>
-        </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">금액 블러 처리</p>
-        <ul>
-          <li><strong>홈은 지금 상태부터</strong> — 정비가 진행 중이면 접수 → 확정 → 정비 중 → 완료 가운데 어디인지 홈에서 바로 보인다</li>
-          <li><strong>1년을 그림으로</strong> — 상품 상세에서 12개월 중 언제 방문하는지, 항목마다 몇 번 교체하는지 보여 준다. 항목을 누르면 무엇이 좋고 어떻게 진행되는지 설명이 나온다</li>
-          <li><strong>예약은 단계가 열리는 순서대로</strong> — 주소를 정해야 날짜를 고를 수 있다. 구독에 포함된 방문이라 첫 화면에 "따로 결제하지 않아요"를 적었다</li>
-        </ul>
-      </section>
-
-      <!-- ============ 3. 어드민 ============ -->
-      <section>
-        <h2><span class="num">03</span>어드민 — 할 일이 먼저 보이고, 실수는 확정 전에 막는다</h2>
-        <p>
-          운영 매니저가 가장 먼저 알아야 하는 건 <strong>지금 처리해야 할 일</strong>입니다.
-          어느 화면에 있든 오른쪽 위 알림을 열면 확정을 기다리는 방문이 맨 위에 나오고, 그 아래에 새 구독 신청, 방문 요청, 1:1 상담이 시간순으로 쌓입니다.
-        </p>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-25-alerts.png" target="_blank">
-            <img src="../assets/ride-care/admin-25-alerts.png" alt="어드민 알림 — 지금 처리할 일과 최근 알림" loading="lazy" />
-          </a>
-          <figcaption>어드민 알림 — "지금 처리할 일"을 최근 알림과 나눠 맨 위에 둔다 (주소 · 연락처 블러 처리)</figcaption>
-        </figure>
-        <p>
-          방문은 매니저가 시각을 정해 확정합니다. 확정 창에는 고객이 희망한 날짜와 시간대를 표시하고, <strong>다른 시각을 고르면 "통화로 조율했는지 확인하세요"라고 경고</strong>합니다.
-          전화로 조율해 바꾸는 경우도 있으니 막지는 않고, 실수로 바꾸는 것만 걸러 냅니다. 담당 기사도 이 창에서 정합니다. 정하지 않으면 어떤 기사에게도 보이지 않는다는 것도 바로 옆에 적었습니다.
-        </p>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-23-visit-confirm.png" target="_blank">
-            <img src="../assets/ride-care/admin-23-visit-confirm.png" alt="예약 확정 창 — 고객 희망과 다른 시각 경고, 담당 기사" loading="lazy" />
-          </a>
-          <figcaption>예약 확정 — 고객 희망(18일 오전)과 다른 시각을 고르면 노란 경고가 뜬다</figcaption>
-        </figure>
-        <p>
-          확정하면 고객에게 알림이 가고, 고객은 앱에서 <strong>"일정 확인했어요"</strong>를 눌러 답합니다.
-          답이 없으면 어드민에 "고객 미확인 — 출발 전에 전화하세요"가 남습니다. 기사가 헛걸음하는 일을 막으려고, 확인이 안 된 방문은 사람이 한 번 더 챙기게 했습니다.
-        </p>
-        <div class="fig-grid-4" style="grid-template-columns: repeat(3, minmax(0, 240px)); justify-content: center;">
-          <figure>
-            <a href="../assets/ride-care/06-booking-detail.png" target="_blank"><img src="../assets/ride-care/06-booking-detail.png" alt="예약 상세 — 확정 대기, 희망 일정" loading="lazy" /></a>
-            <figcaption>확정 전 — 희망 일정만</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/17-booking-confirmed.png" target="_blank"><img src="../assets/ride-care/17-booking-confirmed.png" alt="예약 상세 — 예약 확정, 일정 확인 완료" loading="lazy" /></a>
-            <figcaption>확정 후 — 고객이 일정을 확인</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/26-booking-list.png" target="_blank"><img src="../assets/ride-care/26-booking-list.png" alt="내 예약 — 상태별 목록" loading="lazy" /></a>
-            <figcaption>내 예약 — 상태별로 모아 보기</figcaption>
-          </figure>
-        </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">주소 블러 처리</p>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-22-visit-confirmed.png" target="_blank">
-            <img src="../assets/ride-care/admin-22-visit-confirmed.png" alt="어드민 방문 상세 — 고객 확인됨, 담당 기사" loading="lazy" />
-          </a>
-          <figcaption>방문 상세 — 고객이 확인하면 "고객 확인됨"과 시각이 남는다 (주소 · 연락처 블러 처리)</figcaption>
-        </figure>
-        <p>
-          가격의 바탕이 되는 원가는 차종, 부품, 지역으로 흩어져 있던 메뉴를 <strong>"원가 관리" 하나로 합쳤습니다</strong>. 차종별 값은 비워 두면 전 차종 공통 값을, 지역 단가는 상위 지역 값을 따릅니다.
-          원가가 없는 차종은 0원으로 계산하지 않고 가격에서 빼서, 원가 누락이 싼 가격으로 새어 나가지 않게 했습니다.
-        </p>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-24-cost-by-car.png" target="_blank">
-            <img src="../assets/ride-care/admin-24-cost-by-car.png" alt="원가 관리 — 차종별 항목 원가" loading="lazy" />
-          </a>
-          <figcaption>원가 관리 · 차종 — 부품으로 계산하거나 직접 넣고, 비우면 공통 값을 따른다 (원가 블러 처리)</figcaption>
-        </figure>
-      </section>
-
-      <!-- ============ 4. 구독 ============ -->
-      <section>
-        <h2><span class="num">04</span>구독 — 신청부터 첫 결제, 해지까지</h2>
-        <p>
-          처음에는 결제를 현장에서 받았지만, 멤버십은 매달 자동으로 결제돼야 하는 상품입니다. 그래서 <strong>카드 정기 결제가 붙은 구독</strong>을 만들었습니다.
-          첫 대상은 법인 차량이라 아무나 바로 가입하게 두지 않고, 회사가 정말 그 차를 쓰는지 확인하는 단계를 넣었습니다.
-        </p>
-        <ul>
-          <li><strong>신청</strong> — 고객은 회사명과 차량 번호만 적습니다. 신청 화면 맨 위에 앞으로 거칠 네 단계(신청 → 법인 확인·승인 → 카드 등록·첫 결제 → 이용 시작)를 먼저 보여 줍니다</li>
-          <li><strong>승인</strong> — 매니저가 법인 명단과 전화로 확인한 뒤 승인합니다. 승인하면 고객에게 알림이 가고, 고객이 14일 안에 카드를 등록해 첫 결제를 해야 구독이 시작됩니다. 같은 차를 다시 신청하면 승인 없이 바로 결제 대기로 갑니다</li>
-          <li><strong>첫 결제와 정기 결제</strong> — 첫 결제가 되면 "구독이 시작됐어요" 알림과 함께 다음 결제일을 알려 주고, 그다음부터는 등록한 카드로 매달 자동 결제됩니다. 구독 화면에는 지금 잡을 수 있는 방문과 항목별로 남은 교체 횟수가 함께 보입니다</li>
-          <li><strong>청약철회와 해지</strong> — 시작 후 7일 안이고 방문 정비를 받기 전이면 전액 돌려줍니다. 구독 화면에 철회할 수 있는 마감일을 날짜로 적어 두고, 해지는 따로 둡니다</li>
-        </ul>
-        <div class="fig-grid-4">
-          <figure>
-            <a href="../assets/ride-care/19-sub-apply.png" target="_blank"><img src="../assets/ride-care/19-sub-apply.png" alt="법인차량 구독 신청 — 진행 네 단계 안내" loading="lazy" /></a>
-            <figcaption>신청 — 네 단계를 먼저 보여 준다</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/30-sub-pay.png" target="_blank"><img src="../assets/ride-care/30-sub-pay.png" alt="구독 상세 — 결제 대기, 카드 선택" loading="lazy" /></a>
-            <figcaption>승인 후 — 카드를 골라 첫 결제</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/21-sub-started.png" target="_blank"><img src="../assets/ride-care/21-sub-started.png" alt="첫 결제 후 구독 시작 알림과 방문 예약" loading="lazy" /></a>
-            <figcaption>이용 중 — 다음 결제일, 남은 교체</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/22-sub-payments.png" target="_blank"><img src="../assets/ride-care/22-sub-payments.png" alt="결제 내역, 청약철회 마감일, 구독 해지" loading="lazy" /></a>
-            <figcaption>결제 내역 · 청약철회 · 해지</figcaption>
-          </figure>
-        </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">금액 · 카드 번호 블러 처리</p>
-        <p>
-          어드민의 구독 화면은 <strong>구독, 방문, 결제 확인 필요, 못 받은 정산</strong> 네 탭으로 나눴습니다.
-          결제는 회차마다 예정일, 금액, 상태, 시도 횟수, 다음 시도, 카드, 영수증, 실패 사유를 남기고, 환불하면 누가 언제 왜 했는지가 같은 줄에 붙습니다.
-        </p>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-19-sub-approve.png" target="_blank">
-            <img src="../assets/ride-care/admin-19-sub-approve.png" alt="어드민 구독 승인 — 법인 확인 안내" loading="lazy" />
-          </a>
-          <figcaption>구독 승인 — 승인하면 무슨 일이 일어나는지 버튼 바로 위에 적었다 (연락처 · 금액 블러 처리)</figcaption>
-        </figure>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-20-sub-payments.png" target="_blank">
-            <img src="../assets/ride-care/admin-20-sub-payments.png" alt="어드민 구독 상세 — 진행 이력과 결제 회차" loading="lazy" />
-          </a>
-          <figcaption>구독 상세 — 신청 · 승인 · 이용 기간 · 다음 결제일과 결제 회차. 추가 정비 결제는 옆 탭에 따로 모인다 (테스트 데이터, 연락처 · 금액 · 카드 블러 처리)</figcaption>
-        </figure>
-      </section>
-
-      <!-- ============ 5. 현장 정비 ============ -->
-      <section>
-        <h2><span class="num">05</span>현장 정비 — 매뉴얼 한 벌이 기사 화면과 고객 기록이 된다</h2>
-        <p>
-          방문 정비는 기사가 고객의 차 앞에서 혼자 합니다. 고객은 그 자리에 없는 경우가 많아서, <strong>무엇을 했는지 사진으로 남겨 보여 주는 것</strong>이 곧 서비스의 신뢰였습니다.
-          그래서 정비 순서를 어드민에서 한 번 정의하면, 그게 기사가 따라가는 체크리스트가 되고 고객 앱의 정비 기록이 되도록 묶었습니다.
-        </p>
-        <ul>
-          <li><strong>정비 매뉴얼</strong> — 공통 시작, 정비 항목별 단계, 공통 마무리로 나눕니다. 예약에 든 항목의 단계만 공통 시작과 마무리 사이에 들어갑니다. 단계마다 기사용 안내(어드민에만 보임)와 고객용 설명(고객 앱에 보임)을 따로 쓰고, 사진이 꼭 필요한 단계를 표시합니다</li>
-          <li><strong>사진은 몰아서 올리고 나중에 분류</strong> — 작업 중에는 단계마다 화면을 오갈 여유가 없습니다. 한꺼번에 올린 뒤 사진을 보며 단계를 누르면 붙고 바로 다음 장으로 넘어갑니다</li>
-          <li><strong>빠뜨리면 완료할 수 없다</strong> — 필요한 사진이 없거나 부품을 교체했는지 고르지 않으면 "정비 완료"가 열리지 않고, 몇 개가 남았는지 아래에 보입니다. 끝내기 전에 고객에게 보일 화면도 미리 볼 수 있습니다</li>
-          <li><strong>고객 부재</strong> — 도착하고 15분이 지나고, 전화를 2번 이상 한 다음에만 누를 수 있습니다. 부재 처리가 다툼이 되지 않도록 조건을 화면이 대신 지킵니다</li>
-          <li><strong>고객 앱</strong> — 정비가 끝나면 단계마다 찍은 사진과 고객용 설명이 시간순 기록으로 남습니다. 단계에 붙이지 않은 사진은 "그 밖의 사진 · 동영상"으로 따로 보입니다</li>
-        </ul>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-21-service-manual.png" target="_blank">
-            <img src="../assets/ride-care/admin-21-service-manual.png" alt="어드민 정비 매뉴얼 — 단계별 기사용 안내와 고객용 설명, 사진 필수" loading="lazy" />
-          </a>
-          <figcaption>정비 매뉴얼 — 단계마다 기사용 안내와 고객용 설명을 나눠 쓰고, 사진이 필요한 단계를 정한다</figcaption>
-        </figure>
-        <div class="fig-grid-4" style="grid-template-columns: 1.6fr 1.35fr 1fr; align-items: start;">
-          <figure>
-            <a href="../assets/ride-care/24-tech-start.png" target="_blank"><img src="../assets/ride-care/24-tech-start.png" alt="기사 화면 — 도착 후 고객 부재 조건" loading="lazy" /></a>
-            <figcaption>기사 화면 — 도착, 고객 부재 조건</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/25-tech-steps.png" target="_blank"><img src="../assets/ride-care/25-tech-steps.png" alt="기사 화면 — 사진을 단계에 분류" loading="lazy" /></a>
-            <figcaption>사진 분류 — 누르면 붙고 다음 장</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/23-service-record.png" target="_blank"><img src="../assets/ride-care/23-service-record.png" alt="고객 앱 정비 기록 — 단계별 사진 타임라인" loading="lazy" /></a>
-            <figcaption>고객 앱 — 정비 기록</figcaption>
-          </figure>
-        </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">주소 · 연락처 블러 처리 · 정비 사진은 AI로 만든 예시 이미지</p>
-
-        <h3>현장에서 추가로 고칠 게 생기면</h3>
-        <p>
-          구독에 없는 작업이 현장에서 나올 때가 있습니다. 말로만 합의하고 나중에 청구하면 금액을 두고 다툴 수 있어서, <strong>고객이 앱에서 승인하고 결제가 끝난 뒤에만 작업하도록</strong> 순서를 정했습니다.
-        </p>
-        <ul>
-          <li><strong>요청</strong> — 기사가 작업 이름과 금액(부품 + 공임)을 적고, 보내기 전에 한 번 더 확인합니다</li>
-          <li><strong>승인</strong> — 고객은 알림을 받고 금액과 결제될 카드를 본 뒤 승인하거나 "이번엔 안 할게요"를 누릅니다. 승인하면 구독 카드로 바로 결제됩니다</li>
-          <li><strong>시간 제한</strong> — 30분 안에 승인하지 않으면 그날은 하지 않습니다. 기사가 기약 없이 기다리지 않게 했습니다</li>
-        </ul>
-        <div class="fig-grid-4" style="grid-template-columns: 1.6fr 1fr 1.6fr; align-items: start;">
-          <figure>
-            <a href="../assets/ride-care/28-extra-request.png" target="_blank"><img src="../assets/ride-care/28-extra-request.png" alt="기사 화면 — 추가 정비 금액 확인 후 요청" loading="lazy" /></a>
-            <figcaption>① 기사 — 금액을 확인하고 요청</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/27-extra-approve.png" target="_blank"><img src="../assets/ride-care/27-extra-approve.png" alt="고객 앱 — 추가 정비 승인과 결제" loading="lazy" /></a>
-            <figcaption>② 고객 — 남은 시간 안에 승인</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/29-extra-waiting.png" target="_blank"><img src="../assets/ride-care/29-extra-waiting.png" alt="기사 화면 — 고객 승인 대기" loading="lazy" /></a>
-            <figcaption>③ 기사 — 승인될 때까지 대기</figcaption>
-          </figure>
-        </div>
-        <p style="text-align:center; font-size:14px; color: var(--ink-faint); margin-top:-20px;">금액 · 카드 번호 · 주소 · 연락처 블러 처리</p>
-      </section>
-
-      <!-- ============ 6. 계정 ============ -->
-      <section>
-        <h2><span class="num">06</span>계정 — 한 사람은 한 계정</h2>
-        <p>
-          로그인은 카카오, 네이버, 애플, 아이디 중에 고를 수 있습니다. 그런데 정비 예약과 방문에는 연락처가 꼭 필요해서 본인인증을 필수로 받습니다.
-          그러다 보니 카카오로 가입했던 사람이 다른 날 애플로 들어와 본인인증을 하면, <strong>같은 사람이 계정 두 개</strong>를 갖게 되는 문제가 생겼습니다.
-        </p>
-        <div class="decision">
-          <div class="title">결정 — 같은 사람이 확인되면 어떻게 할 것인가</div>
-          <ol>
-            <li><span class="opt">A</span><div><strong>합칠지 고객에게 묻는다</strong> — 친절해 보이지만, 본인인증이 필수라 "합치지 않음"을 고르면 더 갈 수 있는 길이 없다</div></li>
-            <li class="chosen"><span class="opt">선택</span><div><strong>묻지 않고 먼저 가입한 계정에 합친 뒤 알린다</strong> — 로그인 수단만 옮겨 붙이고, 어느 수단으로 들어와도 같은 계정이 되게 한다</div></li>
-          </ol>
-          <p class="why">고를 수 없는 질문은 묻지 않기로 했습니다. 대신 합친 직후 무슨 일이 있었는지와, 연결된 로그인 수단을 어디서 볼 수 있는지 바로 알려 줍니다.</p>
-        </div>
-        <div class="fig-grid-3">
-          <figure>
-            <a href="../assets/ride-care/10-verify.png" target="_blank"><img src="../assets/ride-care/10-verify.png" alt="본인인증 — 연락처가 필요한 이유" loading="lazy" /></a>
-            <figcaption>본인인증 — 왜 필요한지부터</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/11-account-merged.png" target="_blank"><img src="../assets/ride-care/11-account-merged.png" alt="기존 계정과 연결했습니다 안내" loading="lazy" /></a>
-            <figcaption>합친 뒤 알림</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/16-withdraw.png" target="_blank"><img src="../assets/ride-care/16-withdraw.png" alt="계정 관리 — 연결된 로그인 수단, 탈퇴 확인" loading="lazy" /></a>
-            <figcaption>로그인 수단 "카카오 · Apple" (이메일 블러 처리)</figcaption>
-          </figure>
-        </div>
-        <p>
-          합칠 때 가장 신경 쓴 건 <strong>조용히 사라지는 데이터</strong>였습니다. 회원에 붙어 있는 표마다 "통합할 때 옮길지"를 정해 문서로 남겼습니다.
-          예약, 상담, 내 차는 옮기고, 알림함, 푸시 토큰, 약관 동의는 옮기지 않습니다.
-        </p>
-        <h3>여러 기기에서 로그인</h3>
-        <p>
-          여러 기기에서 동시에 로그인할 수 있게 하되, 기기 하나를 세션 하나로 보고 수에 상한을 뒀습니다.
-          그리고 로그아웃, 모든 기기에서 로그아웃, 비밀번호 변경, 관리자 정지마다 <strong>어디까지 끊을지</strong>를 따로 정했습니다.
-        </p>
-      </section>
-
-      <!-- ============ 7. 탈퇴 ============ -->
-      <section>
-        <h2><span class="num">07</span>탈퇴 — 치우는 순서가 핵심</h2>
-        <p>
-          탈퇴는 버튼 하나지만 뒤에서는 외부 로그인 연결, 알림, 기기, 세션, 회원 정보를 차례로 지워야 합니다.
-          중간에 하나가 실패하면 반쯤 지워진 계정이 남습니다. 그래서 <strong>순서를 정하고 회원 정보는 맨 마지막에</strong> 지우게 했습니다.
-          도중에 실패해도 다시 누르면 남은 단계부터 이어서 진행됩니다.
-        </p>
-        <ul>
-          <li><strong>지워지는 것을 그대로 말한다</strong> — 확인창에 실명, 생년월일, 연락처와 연결된 로그인 수단, 받은 알림이 지워지고 되돌릴 수 없다고 적었다</li>
-          <li><strong>다시 가입할 수 있게</strong> — 처음엔 지운 표시만 남기는 방식이었는데, 같은 사람이 다시 가입하면 중복으로 막혔다. 로그인 수단은 실제로 지우는 쪽으로 바꿨다</li>
-          <li><strong>어드민에서도 찾을 수 없게</strong> — 탈퇴 이력에는 가입일, 탈퇴일, 이용 기간만 남고 이름과 연락처는 남지 않는다</li>
-        </ul>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-07-withdrawn.png" target="_blank">
-            <img src="../assets/ride-care/admin-07-withdrawn.png" alt="탈퇴 이력 — 이름과 연락처 없이 기간만" loading="lazy" />
-          </a>
-          <figcaption>어드민 탈퇴 이력 — "이름 · 연락처는 탈퇴 때 지워져 찾을 수 없어요"</figcaption>
-        </figure>
-      </section>
-
-      <!-- ============ 8. 알림 ============ -->
-      <section>
-        <h2><span class="num">08</span>알림 — 광고성은 아직 보낼 수 없게</h2>
-        <p>
-          예약 확정, 상담 답변, 점검 공지처럼 서비스에 필요한 알림은 서버가 상황마다 보내고, 운영 매니저도 어드민에서 직접 보낼 수 있습니다.
-          문제는 이벤트나 프로모션 같은 <strong>광고성 알림</strong>이었습니다.
-        </p>
-        <div class="decision">
-          <div class="title">결정 — 광고성 푸시를 지금 열 것인가</div>
-          <ol>
-            <li><span class="opt">A</span><div><strong>열어 두고 주의해서 쓴다</strong> — 정보통신망법상 광고성 알림은 마케팅 수신 동의자에게만 보낼 수 있는데, 당시 구조로는 동의자만 골라낼 방법이 없었다</div></li>
-            <li class="chosen"><span class="opt">선택</span><div><strong>서버가 거절한다</strong> — 어드민에서 광고성을 고를 수 없고, 요청이 와도 서버가 받지 않는다</div></li>
-          </ol>
-          <p class="why">사람이 조심하는 것에 기대지 않고 구조로 막았습니다. 나중에 열 때 함께 해야 할 것(동의자만 걸러 보내기, 야간 발송 금지, 제목에 "(광고)" 표기)도 미리 적어 두었습니다.</p>
-        </div>
-        <figure class="breakout">
-          <a href="../assets/ride-care/admin-08-push.png" target="_blank">
-            <img src="../assets/ride-care/admin-08-push.png" alt="푸시 발송 — 공지성만 가능, 발송 이력" loading="lazy" />
-          </a>
-          <figcaption>어드민 푸시 발송 — 광고성은 비활성. 발송 결과에 성공 · 실패 기기 수와 정리된 무효 토큰 수가 남는다 (테스트 문구 · 보낸 사람 블러 처리)</figcaption>
-        </figure>
-        <div class="fig-grid-3">
-          <figure>
-            <a href="../assets/ride-care/14-push-android.png" target="_blank"><img src="../assets/ride-care/14-push-android.png" alt="안드로이드 알림센터의 라이드 알림" loading="lazy" /></a>
-            <figcaption>받는 쪽 — 상담, 예약 확정, 공지</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/15-inbox.png" target="_blank"><img src="../assets/ride-care/15-inbox.png" alt="앱 알림함" loading="lazy" /></a>
-            <figcaption>앱 알림함</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/08-notification.png" target="_blank"><img src="../assets/ride-care/08-notification.png" alt="알림 설정 — 마케팅 정보 수신 동의" loading="lazy" /></a>
-            <figcaption>마케팅 수신 동의는 따로 받는다</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- ============ 7. 상담 ============ -->
-      <section>
-        <h2><span class="num">09</span>1:1 상담 — 자동 응답에서 상담사까지</h2>
-        <p>
-          자주 묻는 질문은 FAQ 버튼으로 바로 답하고, 그래도 해결이 안 되면 상담사를 연결합니다.
-          FAQ는 어드민에서 관리하고, 상담 가능 시간과 공휴일도 어드민에서 정합니다.
-        </p>
-        <div class="fig-grid">
-          <figure>
-            <a href="../assets/ride-care/admin-15-consult-chat.png" target="_blank"><img src="../assets/ride-care/admin-15-consult-chat.png" alt="어드민 1:1 상담 대화" loading="lazy" /></a>
-            <figcaption>어드민 — 상담 진행 중</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/admin-16-consult-warning.png" target="_blank"><img src="../assets/ride-care/admin-16-consult-warning.png" alt="욕설 · 비방 경고 확인창" loading="lazy" /></a>
-            <figcaption>욕설 · 비방 경고 남기기</figcaption>
-          </figure>
-        </div>
-        <ul>
-          <li><strong>답하려면 먼저 맡는다</strong> — 대기 중인 상담은 "맡기"를 눌러야 답할 수 있어서, 두 사람이 같은 고객에게 동시에 답하지 않는다</li>
-          <li><strong>답이 없으면 정리된다</strong> — 상담사가 답한 뒤 고객이 10분 동안 말이 없으면 종료되고, 종료 1분 전에 알림이 간다</li>
-          <li><strong>상담사도 보호한다</strong> — 상담 시작 때 욕설 · 비방 안내를 띄우고, 상담사는 경고를 남긴 뒤에도 계속되면 종료할 수 있다</li>
-        </ul>
-        <div class="fig-grid-3">
-          <figure>
-            <a href="../assets/ride-care/09-support.png" target="_blank"><img src="../assets/ride-care/09-support.png" alt="앱 고객센터 — FAQ 자동 응답" loading="lazy" /></a>
-            <figcaption>FAQ 자동 응답</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/12-support-connecting.png" target="_blank"><img src="../assets/ride-care/12-support-connecting.png" alt="상담사 연결 중" loading="lazy" /></a>
-            <figcaption>상담사 연결 중</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/ride-care/13-support-chat.png" target="_blank"><img src="../assets/ride-care/13-support-chat.png" alt="앱 상담 대화" loading="lazy" /></a>
-            <figcaption>상담사와 대화</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- ============ 10. 장애 ============ -->
-      <section>
-        <h2><span class="num">10</span>장애 — 로컬에서는 멀쩡했던 두 가지</h2>
-        <h3>본인인증이 전부 거절됐다</h3>
-        <p>
-          dev 환경에서 인증을 정상적으로 마쳐도 모두 실패로 돌아왔습니다. 인증사는 실패 코드만 줬고, 처음엔 인증사 쪽 문제로 보였습니다.
-          로그를 따라가 보니 원인은 <strong>우리 서버의 검증 코드</strong>였습니다. 응답 값 하나를 다른 값들처럼 복호화하고 있었는데,
-          하필 그 값이 복호화가 가능한 모양이라 오류 없이 엉뚱한 값이 나왔습니다. 테스트는 가짜 암호화가 값을 그대로 돌려주게 되어 있어서 모두 통과했습니다.
-          검증 방식을 고치고, 테스트의 가짜 암호화가 실제로 값을 바꾸게 해서 같은 실수가 다시 통과하지 못하게 했습니다.
-        </p>
-        <h3>"모든 기기에서 로그아웃"이 dev에서만 실패했다</h3>
-        <p>
-          로컬에서는 잘 되는데 dev 서버에서만 오류가 났습니다. dev는 저장소가 여러 대로 나뉜 구조라 한 번에 여러 키를 지우는 명령이 거부됐고,
-          로컬은 한 대짜리라 재현되지 않았습니다. 키를 하나씩 지우게 고쳤고, 키를 한곳에 모으는 다른 방법은
-          <strong>키 이름이 바뀌어 모든 사용자가 로그아웃되는 문제</strong>가 있어 고르지 않았습니다.
-        </p>
-        <div class="callout">
-          <div class="title">배운 것</div>
-          외부 서비스를 의심하기 전에 우리 로그부터 본다. 로컬과 운영 환경이 다른 부분은 테스트로 규칙을 못 박는다.
-        </div>
-      </section>
-
-      <!-- ============ 11. 일하는 방식 ============ -->
-      <section>
-        <h2><span class="num">11</span>일하는 방식 — 기록하고, 규칙으로 올린다</h2>
-        <p>
-          작업마다 무엇을 왜 했는지와 빠졌던 함정을 날짜별로 기록했습니다. 겪은 사고는 프로젝트 규칙 문서로 올려,
-          Claude Code와 사람이 같은 규칙을 보고 일하게 했습니다. 위의 두 장애도 이렇게 규칙이 되어 다음 작업부터 같은 실수를 막고 있습니다.
-        </p>
-        <div class="callout">
-          <div class="title">지금 상태</div>
-          구독 정기 결제와 현장 정비 기록까지 만들었고, dev 서버에서 실기기로 확인하는 중입니다. 운영 서버 개시와 앱스토어 · 플레이스토어 제출이 남았습니다.
-          화면 속 데이터는 테스트 데이터이며, 출시 후 실제 지표가 생기면 업데이트할 예정입니다.
-        </div>
-      </section>
-
-    </div>
-  </article>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <a class="back-link" href="../index.html">← 프로젝트 목록으로</a>
-      <div class="contact-row">
-        <a href="mailto:dnwlgn0807@naver.com">dnwlgn0807@naver.com</a>
-        <a href="https://github.com/uzyhu" target="_blank">github.com/uzyhu</a>
-      </div>
-      <p>© 2026 우지후</p>
-    </div>
-  </footer>
-
+<script src="../assets/home.js?v=20261217i"></script>
 </body>
 </html>

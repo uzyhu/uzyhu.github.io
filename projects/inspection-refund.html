@@ -3,232 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>법정검사 비용 환급 시스템 | 우지후</title>
+  <title>법정검사 비용 환급 | 우지후</title>
+  <meta name="description" content="고객이 먼저 낸 검사비를 돌려주는 일을 전화와 카톡, 수기 이체로 하고 있었습니다. 열흘 만에 시스템으로 옮겼습니다." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/style.css?v=20261124" />
+  <link rel="stylesheet" href="../assets/home.css?v=20261217i" />
 </head>
-<body>
+<body class="case t-refund">
+  <div class="layout">
 
-  <header class="site-header">
-    <div class="inner">
-      <a class="logo" href="../index.html">우지후</a>
-      <nav>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="case-hero">
-    <div class="wrap">
-      <a class="back-link" href="../index.html">← 프로젝트 목록</a>
-      <div class="eyebrow">Case Study</div>
-      <h1>법정검사 비용 환급 시스템<br />전화로 돌아가던 정산 업무의 자동화</h1>
-      <p class="lede">
-        렌탈 차량이 법정검사(정기·종합검사)를 받으면, 고객이 선지불한 검사비를 회사가 확인하고 환급해야 합니다.
-        전화와 카카오톡, 수기 이체로 돌아가던 이 정산 업무를 고객 셀프 청구 + OCR 자동 입력 +
-        입금 문자 매칭으로 자동화했습니다. 기획, 디자인, 프론트엔드를 전담해
-        백엔드 개발자·법정검사팀과 협업하며 열흘 만에 배포했습니다.
-      </p>
-      <dl class="meta-grid">
-        <div><dt>역할</dt><dd>기획 · 디자인 · 프론트엔드 개발 전담</dd></div>
-        <div><dt>기간</dt><dd>2026.05.19 – 05.28 (10일)</dd></div>
-        <div><dt>사용자</dt><dd>검사받은 고객 · 법정검사팀</dd></div>
-        <div><dt>핵심 스택</dt><dd>React · TypeScript · Vite</dd></div>
+    <aside>
+      <a class="back" href="../index.html#projects">← 우지후</a>
+      <h1>법정검사 비용 환급</h1>
+      <div class="job">기획 · 디자인 · 프론트엔드</div>
+      <dl class="facts">
+        <div><dt>기간</dt><dd>2026.05.19 – 05.28</dd></div>
+        <div><dt>스택</dt><dd>React, TypeScript, Vite</dd></div>
+        <div><dt>결과</dt><dd>문의 전화 23% 감소 (월 1,102건 → 844건)</dd></div>
       </dl>
-    </div>
+      <nav aria-label="이 프로젝트의 내용">
+        <a href="#s1">청구</a>
+        <a href="#s2">대조</a>
+        <a href="#s3">이체 확인</a>
+        <a href="#s4">관리</a>
+      </nav>
+    </aside>
+
+    <main>
+      <p class="intro">검사비 환급을<br />전화 없이 끝나게</p>
+
+      <section class="scene" id="s1">
+        <h2>전화 대신 링크 하나</h2>
+        <p class="lead">차량번호를 확인하고, 영수증을 찍고, 계좌를 적으면 끝납니다. 고객 화면은 세 단계로 줄이고 복잡한 일은 어드민에 뒀습니다.</p>
+        <div class="stage"><div class="phone"><img src="../assets/case/refund-claim.jpg" width="719" height="1561" alt="청구 금액과 영수증 입력" loading="lazy" /></div><div class="phone"><img src="../assets/case/refund-done.jpg" width="719" height="1561" alt="청구 접수 완료" loading="lazy" /></div></div>
+      </section>
+
+      <section class="scene" id="s2">
+        <h2>LLM이 읽고, 어긋난 것만 사람이 본다</h2>
+        <p class="lead">고객이 적은 금액, 영수증에서 읽은 금액, 실제 보낸 금액을 나란히 맞춰 봅니다. 영수증 인식은 백엔드에서 만들었고, 저는 대조와 검수 흐름을 설계했습니다.</p>
+        <div class="stage"><img class="window fit" src="../assets/case/refund-match.jpg" width="1360" height="1044" alt="청구, 증빙, 실이체 금액 대조" loading="lazy" /></div><dl class="pick"><div><dt>안 고른 것</dt><dd>읽은 값으로 바로 지급. 하나만 틀려도 잘못된 송금이 된다</dd></div><div class="on"><dt>고른 것</dt><dd>세 금액을 맞춰 보고 다를 때만 사람이 확인</dd></div></dl>
+      </section>
+
+      <section class="scene" id="s3">
+        <h2>자동이 실패할 때도 준비한다</h2>
+        <p class="lead">은행 입금 문자로 이체를 자동 확인합니다. 문자 연동이 안 될 때는 담당자가 직접 입력합니다.</p>
+        <div class="stage center"><div class="card" style="--c: 48cqw"><img src="../assets/case/refund-modal.jpg" width="890" height="796" alt="실이체금액 직접 입력 창" loading="lazy" /></div></div>
+      </section>
+
+      <section class="scene" id="s4">
+        <h2>1만 4천 건을 한 목록에서</h2>
+        <p class="lead">미수검, 수검완료, 청구요청, 지급완료. 어디까지 왔는지 탭으로 나눠 봅니다.</p>
+        <div class="stage"><img class="window" src="../assets/case/refund-list.jpg" width="2000" height="974" alt="법정검사 전체 목록" loading="lazy" /></div>
+      </section>
+
+      <a class="next" href="ride-sales.html"><span>다음 프로젝트</span><b>RIDE SALES</b></a>
+    </main>
+
   </div>
-
-  <article class="case">
-    <div class="wrap">
-
-      <!-- ============ 한눈에 보기 ============ -->
-      <section class="highlights">
-        <div class="section-label">핵심 성과 · 한눈에 보기</div>
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <h3>정산 관련 전화 1,102건 → 844건 (약 23% 감소)</h3>
-            <p>전화·카카오톡·수기 대량이체로 처리하던 검사비 정산을 셀프 청구 플로우로 전환 — 월 전화량 기준 도입 전(5월) 1,102건에서 도입 후(7월) 844건으로 감소</p>
-          </div>
-          <div class="kpi-card">
-            <h3>열흘 만에 기획부터 배포까지</h3>
-            <p>기획·디자인·프론트엔드를 전담해 10일 만에 배포 — 고객 플로우를 3단계로 최소화하고 복잡함은 어드민에 배치</p>
-          </div>
-          <div class="kpi-card">
-            <h3>1만 4천여 건 상태 파이프라인 관리</h3>
-            <p>미수검 → 수검완료 → 청구요청 → 지급완료 흐름으로 14,000건+ 차량의 검사·정산 현황을 한 화면에서 관리</p>
-          </div>
-          <div class="kpi-card">
-            <h3>금액 3중 대조 구조 설계</h3>
-            <p>LLM OCR 자동 입력값을 청구·증빙·실이체 금액으로 분리 대조하고, 입금 문자 자동 매칭과 수동 폴백까지 설계</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ 1. 문제 ============ -->
-      <section>
-        <h2><span class="num">01</span>문제 — 정산 창구가 전화였다</h2>
-        <p>
-          검사받은 고객이 팀에 <strong>전화</strong>를 걸고, 담당자가 <strong>카카오톡으로 영수증</strong>을 받고,
-          <strong>은행 대량이체</strong>에 수기로 등록하는 흐름이었습니다.
-        </p>
-        <p>
-          관리 차량 1만 4천 대 규모라 전화가 끊이지 않았고, 금액 대조도 전부 사람 눈이었습니다.
-          이 흐름 전체를 시스템으로 옮기는 게 목표였고, 프론트엔드는 제가 전담했습니다.
-        </p>
-      </section>
-
-      <!-- ============ 2. 접근 ============ -->
-      <section>
-        <h2><span class="num">02</span>접근 — 전화 대신 링크 하나</h2>
-        <p>
-          링크 하나로 청구가 끝나는 <strong>3단계 모바일 플로우</strong>를 만들었습니다 —
-          차량번호 확인 → 청구 입력 → 최종 확인.
-        </p>
-        <div class="fig-grid-3">
-          <figure>
-            <a href="../assets/inspection-refund/m-consent.png" target="_blank">
-              <img src="../assets/inspection-refund/m-consent.png" alt="개인(신용)정보 수집 이용 동의 화면" loading="lazy" />
-            </a>
-            <figcaption>개인(신용)정보 동의 — 수집 목적·항목 명시</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/inspection-refund/m-guide.png" target="_blank">
-              <img src="../assets/inspection-refund/m-guide.png" alt="청구 진행 3단계 안내 모달" loading="lazy" />
-            </a>
-            <figcaption>첫 진입 시 3단계 진행 안내</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/inspection-refund/m-vehicle-check.png" target="_blank">
-              <img src="../assets/inspection-refund/m-vehicle-check.png" alt="차량번호 확인 화면" loading="lazy" />
-            </a>
-            <figcaption>차량번호 입력 → 등록 정보와 자동 대조</figcaption>
-          </figure>
-        </div>
-        <div class="fig-grid-3">
-          <figure>
-            <a href="../assets/inspection-refund/m-claim-input.png" target="_blank">
-              <img src="../assets/inspection-refund/m-claim-input.png" alt="청구 정보 입력 화면" loading="lazy" />
-            </a>
-            <figcaption>청구금액 · 영수증 첨부 · 입금 계좌 입력</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/inspection-refund/m-confirm.png" target="_blank">
-              <img src="../assets/inspection-refund/m-confirm.png" alt="청구 내용 확인 화면" loading="lazy" />
-            </a>
-            <figcaption>제출 전 영수증 미리보기와 최종 확인</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/inspection-refund/m-complete.png" target="_blank">
-              <img src="../assets/inspection-refund/m-complete.png" alt="청구 접수 완료 화면" loading="lazy" />
-            </a>
-            <figcaption>접수 완료 — 처리 소요 기간 안내</figcaption>
-          </figure>
-        </div>
-        <p>
-          차량번호를 입력하면 등록 정보와 자동 대조되고, 영수증은 현장에서 카메라로 바로 찍어 올릴 수 있습니다.
-        </p>
-      </section>
-
-      <!-- ============ 3. Deep dive: OCR ============ -->
-      <section>
-        <h2><span class="num">03</span>Deep dive — 영수증은 LLM이 읽고, 검수는 사람이</h2>
-        <p>
-          영수증은 <strong>LLM(Claude Sonnet 4.5) 기반 OCR</strong>(백엔드 구축)이 파싱해 어드민에 자동 입력됩니다.
-          저는 이 자동화를 안전하게 만드는 쪽을 설계했습니다 — 금액을 <strong>청구(고객 입력) / 증빙(영수증 인식) /
-          실이체(실제 송금)</strong> 셋으로 분리해 대조하고, 불일치하면 사람이 보정합니다.
-        </p>
-        <figure class="breakout">
-          <a href="../assets/inspection-refund/a-detail.png" target="_blank">
-            <img src="../assets/inspection-refund/a-detail.png" alt="법정검사 상세 — 금액 3중 대조와 증빙자료" loading="lazy" />
-          </a>
-          <figcaption>어드민 상세 — 청구·증빙·실이체 금액의 3중 대조, 증빙 영수증과 계좌 정보가 한 화면에</figcaption>
-        </figure>
-        <div class="decision">
-          <div class="title">결정 — OCR 결과를 어디까지 믿을 것인가</div>
-          <ol>
-            <li><span class="opt">A</span><div><strong>OCR 값으로 바로 지급</strong> — 가장 빠르지만, 오인식 한 건이 곧 잘못된 송금이 된다</div></li>
-            <li><span class="opt">B</span><div><strong>OCR 없이 담당자 수기 입력</strong> — 안전하지만, 1만 4천 대 규모에서는 전화 대신 입력 업무가 쌓일 뿐이다</div></li>
-            <li class="chosen"><span class="opt">선택</span><div><strong>자동 입력 + 3중 대조, 불일치만 사람이 보정</strong> — 대부분은 자동으로 흐르고, 사람은 값이 어긋난 건에만 개입한다</div></li>
-          </ol>
-          <p class="why">LLM은 틀릴 수 있다는 걸 전제로 했습니다. 자동화를 포기하지 않으면서 돈이 걸린 오류를 막으려면, 사람의 눈이 필요한 순간을 시스템이 골라 주는 구조가 필요했습니다.</p>
-        </div>
-      </section>
-
-      <!-- ============ 4. Deep dive: 문자 매칭 ============ -->
-      <section>
-        <h2><span class="num">04</span>Deep dive — 이체 확인까지 자동으로</h2>
-        <p>
-          은행 <strong>입금 문자를 연동</strong>해 실이체금액을 자동 매칭하고,
-          연동이 실패할 때를 위한 <strong>수동 입력 폴백</strong>도 함께 설계했습니다 —
-          외부 연동은 반드시 실패하는 순간이 있으니까요.
-        </p>
-        <figure class="breakout">
-          <a href="../assets/inspection-refund/a-list-all.png" target="_blank">
-            <img src="../assets/inspection-refund/a-list-all.png" alt="법정검사 어드민 목록" loading="lazy" />
-          </a>
-          <figcaption>어드민 목록 — 미수검 → 수검완료 → 청구요청 → 지급완료 상태 파이프라인으로 1만 4천여 건 관리</figcaption>
-        </figure>
-        <div class="fig-grid">
-          <figure>
-            <a href="../assets/inspection-refund/a-claims.png" target="_blank">
-              <img src="../assets/inspection-refund/a-claims.png" alt="청구요청 탭 — 문자 매칭 상태" loading="lazy" />
-            </a>
-            <figcaption>청구요청 탭 — 건별 문자 매칭 상태와 수동 입력 진입</figcaption>
-          </figure>
-          <figure>
-            <a href="../assets/inspection-refund/a-transfer-modal.png" target="_blank">
-              <img src="../assets/inspection-refund/a-transfer-modal.png" alt="실이체금액 수동 입력 모달" loading="lazy" />
-            </a>
-            <figcaption>실이체금액 수동 입력 — 문자 연동 실패 시의 폴백</figcaption>
-          </figure>
-        </div>
-        <div class="callout">
-          <div class="title">검사 주체까지 포괄하는 구조</div>
-          고객이 직접 검사받는 경우 외에 <strong>대행업체가 검사를 수행하는 경우</strong>까지 검사구분으로 나눠,
-          건별로 고객 청구 흐름과 대행업체 정산 흐름을 한 파이프라인에서 관리합니다.
-        </div>
-      </section>
-
-      <!-- ============ 5. 스택 ============ -->
-      <section>
-        <h2><span class="num">05</span>기술 스택</h2>
-        <div class="stack-list">
-          <span class="tag">React</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Vite</span>
-          <span class="tag">Figma</span>
-          <span class="tag">LLM 기반 OCR (백엔드 협업)</span>
-        </div>
-      </section>
-
-      <!-- ============ 6. 배운 것 ============ -->
-      <section>
-        <h2><span class="num">06</span>배운 것</h2>
-        <ul>
-          <li><strong>자동화의 목표는 사람을 없애는 게 아니라 전화를 없애는 것.</strong> 반복 커뮤니케이션은 시스템이 받아내고, 사람은 판단과 검수에만 개입하게 만들었다.</li>
-          <li><strong>돈이 걸린 자동화는 대조 구조가 전부다.</strong> 청구·증빙·실이체 세 값을 분리하고 일치를 검증하는 구조가 자동 입력을 믿을 수 있게 만든다.</li>
-          <li><strong>열흘짜리 프로젝트는 범위 결정이 90%다.</strong> 고객 플로우는 3단계로 최소화하고, 복잡함은 어드민 쪽에 몰아넣었다.</li>
-        </ul>
-      </section>
-
-    </div>
-  </article>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <a class="back-link" href="../index.html">← 프로젝트 목록으로</a>
-      <div class="contact-row">
-        <a href="mailto:dnwlgn0807@naver.com">dnwlgn0807@naver.com</a>
-        <a href="https://github.com/uzyhu" target="_blank">github.com/uzyhu</a>
-      </div>
-      <p>© 2026 우지후</p>
-    </div>
-  </footer>
-
+<script src="../assets/home.js?v=20261217i"></script>
 </body>
 </html>
