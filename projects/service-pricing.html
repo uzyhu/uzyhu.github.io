@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/home.css?v=20261217p" />
+  <link rel="stylesheet" href="../assets/home.css?v=20261218b" />
 </head>
 <body class="case t-pricing">
   <div class="layout">
@@ -22,12 +22,15 @@
         <div><dt>기간</dt><dd>2026.10 – 진행 중</dd></div>
         <div><dt>사용자</dt><dd>사업 책임자, 상품 기획</dd></div>
         <div><dt>구현</dt><dd>Claude Code</dd></div>
+        <div><dt>지금</dt><dd>상품 7번 개선, 101개 차종에 적용</dd></div>
       </dl>
       <nav aria-label="이 프로젝트의 내용">
         <a href="#s1">계산</a>
-        <a href="#s2">비교</a>
-        <a href="#s3">보험</a>
-        <a href="#s4">그 밖에</a>
+        <a href="#s2">예상</a>
+        <a href="#s3">비교</a>
+        <a href="#s4">버전</a>
+        <a href="#s5">보험</a>
+        <a href="#s6">그 밖에</a>
       </nav>
     </aside>
 
@@ -35,33 +38,45 @@
       <p class="intro">무엇을 얼마에 팔지<br />바로 답이 나오게</p>
 
       <section class="scene" id="s1">
-        <h2>왼쪽에서 바꾸면 오른쪽에서 답이 나온다</h2>
-        <p class="lead">계약 기간과 방문 주기, 정비 항목을 고르면 월요금과 대당 이익, 손익분기가 바로 바뀝니다.</p>
-        <div class="stage"><img class="window" src="../assets/case/pricing-plan.jpg" width="2000" height="972" alt="상품 구성과 항목별 원가" loading="lazy" /></div>
+        <h2>조건을 바꾸면 원가가 바로 나온다</h2>
+        <p class="lead">계약 기간, 방문 주기, 연 주행거리를 고르면 정비 항목마다 교환 횟수와 원가가 다시 계산되고, 월요금과 손익분기까지 이어집니다.</p>
+        <div class="stage board"><img src="../assets/case/pricing-plan.jpg" width="1700" height="709" alt="상품 구성과 항목별 교환 기준" loading="lazy" /></div>
       </section>
 
       <section class="scene" id="s2">
-        <h2>23,184개 조합을 조건으로 좁힌다</h2>
-        <p class="lead">고객처럼 조건을 하나씩 고르면 맞는 조합만 남습니다. 한 차종 기준입니다.</p>
-        <div class="stage"><img class="window fit" src="../assets/case/pricing-quote.jpg" width="900" height="610" alt="조건으로 조합을 좁히는 표" loading="lazy" /></div>
+        <h2>고객이 덜 쓰면 얼마나 남는지</h2>
+        <p class="lead">고객이 실제로 쓸 것 같은 횟수를 넣으면, 월요금은 그대로 두고 대당 이익이 어떻게 바뀌는지 보여 줍니다. 저장되지 않는 시뮬레이션입니다.</p>
+        <div class="stage center"><div class="card" style="--c: 80cqw"><img src="../assets/case/pricing-sim.jpg" width="986" height="654" alt="예상 사용 횟수 시뮬레이션" loading="lazy" /></div></div>
       </section>
 
       <section class="scene" id="s3">
+        <h2>11,592개 조합을 조건으로 좁힌다</h2>
+        <p class="lead">고객처럼 조건을 하나씩 고르면 맞는 조합만 남습니다. 한 차종 기준입니다.</p>
+        <div class="stage"><img class="window fit" src="../assets/case/pricing-quote.jpg" width="1361" height="1234" alt="조건으로 조합을 좁히는 표" loading="lazy" /></div>
+      </section>
+
+      <section class="scene" id="s4">
+        <h2>한 번 고쳐 101개 차종에</h2>
+        <p class="lead">상품을 고칠 때마다 버전이 쌓입니다. 이 상품은 v1부터 v7까지 바뀌었고, 쓸 버전을 고르면 101개 차종 가격에 한 번에 적용됩니다.</p>
+        <div class="stage peek" style="--c: 36cqw"><img src="../assets/case/pricing-version.jpg" width="566" height="1256" alt="상품 버전 기록 v1부터 v7까지" loading="lazy" /></div>
+      </section>
+
+      <section class="scene" id="s5">
         <h2>조사해 보니 순서를 바꿔야 했다</h2>
         <p class="lead">보험까지 함께 팔려면 라이선스 등 준비할 것이 많았습니다. 법령을 찾아 공유하고, 사업 책임자와 정비부터 여는 것으로 정했습니다.</p>
         <dl class="pick"><div><dt>안 고른 것</dt><dd>정비와 보험 동시 출시. 요건을 갖추는 동안 전체가 묶인다</dd></div><div class="on"><dt>고른 것</dt><dd>정비 먼저. 보험은 도구에 자리만 열어 두고 나중에</dd></div></dl>
       </section>
 
-      <section class="scene" id="s4">
+      <section class="scene" id="s6">
         <h2>함께 만든 것</h2>
         
-        <div class="rows"><div class="row"><b>상품 버전</b><p>고칠 때마다 버전이 쌓이고, 고른 버전을 101개 차종에 한 번에 적용</p></div><div class="row"><b>차종별 가격</b><p>운전자 나이나 사고 이력에 따라 보험 포함 가격이 어떻게 달라지는지 비교</p></div></div>
+        <div class="rows"><div class="row"><b>차종별 가격</b><p>같은 상품이 차종마다 얼마인지, 원가와 이익까지 카드로 비교</p></div><div class="row"><b>원가 관리</b><p>차종과 부품 원가를 한 화면에서. 비워 두면 전 차종 공통 값을 따름</p></div></div>
       </section>
 
       <a class="next" href="ride-care.html"><span>다음 프로젝트</span><b>정비 구독 서비스</b></a>
     </main>
 
   </div>
-<script src="../assets/home.js?v=20261217p"></script>
+<script src="../assets/home.js?v=20261218b"></script>
 </body>
 </html>

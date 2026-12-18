@@ -139,13 +139,14 @@ article.t-intake .phone:nth-child(2) { top: 13cqw; }
 .intro { margin: 4px 0 48px; font-size: 32px; font-weight: 700; line-height: 1.35; letter-spacing: -0.045em; }
 .scene { padding: 52px 0 64px; border-top: 1px solid var(--line); }
 .scene h2 { font-size: 20px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.4; }
-.scene .lead { margin-top: 6px; max-width: 38em; font-size: 16px; line-height: 1.7; color: var(--body); text-wrap: pretty; }
+.scene .lead { margin-top: 6px; font-size: 16px; line-height: 1.7; color: var(--body); text-wrap: pretty; }
 .scene .stage { margin-top: 24px; }
 .scene .stage + .stage { margin-top: 16px; }
 .board { aspect-ratio: auto; }
 .stage.board { aspect-ratio: auto; container-type: normal; padding: 44px; }
 .board img { border-radius: 12px; box-shadow: 0 30px 60px -24px rgba(26, 36, 58, 0.33); }
 .board img { width: 100%; }
+.peek img { position: absolute; left: 50%; top: 6cqw; width: var(--c); translate: -50% 0; border-radius: 14px; box-shadow: 0 30px 60px -24px rgba(26, 36, 58, 0.33); }
 .center { display: grid; place-items: center; }
 .card { width: var(--c); overflow: hidden; border-radius: 16px; background: #fff; box-shadow: 0 30px 60px -24px rgba(26, 36, 58, 0.33); }
 .card img { width: 100%; }
