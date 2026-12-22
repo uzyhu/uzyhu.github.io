@@ -155,6 +155,13 @@ article.t-intake .phone:nth-child(2) { top: 13cqw; }
 .pick dt { font-size: 14px; color: var(--sub); }
 .pick dd { color: var(--sub); text-wrap: pretty; }
 .pick .on dd { color: var(--ink); font-weight: 600; }
+.brief { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 36px; margin: 4px 0 8px; padding: 26px 28px; border-radius: 18px; background: #f5f6f8; }
+.brief h3 { font-size: 14px; font-weight: 700; color: var(--sub); letter-spacing: -0.01em; }
+.brief ul { display: grid; gap: 6px; margin-top: 8px; padding-left: 18px; font-size: 15px; line-height: 1.6; color: var(--ink); }
+.brief li::marker { color: var(--sub); }
+.brief-result { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
+.brief-result b { font-size: 18px; letter-spacing: -0.03em; }
+.brief-result span { font-size: 14.5px; color: var(--sub); }
 .sys { display: grid; gap: 18px; }
 .sys .node, .sys .step { position: relative; border-radius: 12px; background: #fff; box-shadow: 0 16px 36px -22px rgba(26, 36, 58, 0.45); }
 .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
@@ -240,6 +247,7 @@ article.t-intake .phone:nth-child(2) { top: 13cqw; }
   .card { width: min(86cqw, calc(var(--c) * 1.45)); }
   .pick { grid-template-columns: 1fr; gap: 12px; }
   .flow { grid-template-columns: 1fr; }
+  .brief { grid-template-columns: 1fr; padding: 20px; }
   .step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -15px; translate: -50% 0; }
   .tier { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
   .rows .row { grid-template-columns: 1fr; }
