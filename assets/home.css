@@ -162,6 +162,7 @@ article.t-intake .phone:nth-child(2) { top: 13cqw; }
 .brief-result { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
 .brief-result b { font-size: 18px; letter-spacing: -0.03em; }
 .brief-result span { font-size: 14.5px; color: var(--sub); }
+.demo { margin: 22px 0 8px; } .demo video { display: block; width: 100%; height: auto; border-radius: 18px; background: #d6e6ff; }
 .sys { display: grid; gap: 18px; }
 .sys .node, .sys .step { position: relative; border-radius: 12px; background: #fff; box-shadow: 0 16px 36px -22px rgba(26, 36, 58, 0.45); }
 .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }

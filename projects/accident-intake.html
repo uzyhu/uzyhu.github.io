@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/home.css?v=20261222b" />
+  <link rel="stylesheet" href="../assets/home.css?v=20261222c" />
 </head>
 <body class="case t-intake">
   <div class="layout">
@@ -33,7 +33,7 @@
 
     <main>
       <p class="intro">카톡으로 받던 사고 서류를<br />링크 하나로</p>
-      <section class="brief" aria-label="한눈에 보기"><div><h3>기획</h3><ul><li>동의 → 서명 → 본인인증 → 서류 제출을 링크 하나로, 개인 · 법인에 따라 필요한 서류만</li><li>외부 얼굴 인증이 실패해도 면허증 사진을 직접 올려 접수를 끝낼 수 있게 함</li></ul></div><div><h3>개발</h3><ul><li>React · TypeScript로 고객 화면과 어드민 구현</li><li>드래그로 개인정보 가리기, 서명 입력, 거래처 링크에 비밀번호와 만료일</li><li>열람 · 제출 · 링크 만료를 건마다 추적, 직원 대리 접수</li></ul></div><p class="brief-result"><b>545건+ 접수</b><span>도입 후 누적</span></p></section>
+      <section class="brief" aria-label="한눈에 보기"><div><h3>기획</h3><ul><li>동의 → 서명 → 본인인증 → 서류 제출을 링크 하나로, 개인 · 법인에 따라 필요한 서류만</li><li>얼굴 인증이 되면 자동 검증, 안 되면 면허증 사진으로 접수를 끝내고 직원이 어드민에서 확인</li></ul></div><div><h3>개발</h3><ul><li>React · TypeScript로 고객 화면과 어드민 구현</li><li>드래그로 개인정보 가리기, 서명 입력, 거래처 링크에 비밀번호와 만료일</li><li>열람 · 제출 · 링크 만료를 건마다 추적, 직원 대리 접수</li></ul></div><p class="brief-result"><b>545건+ 접수</b><span>도입 후 누적</span></p></section>
 
       <section class="scene" id="s1">
         <h2>동의부터 서류까지 링크 하나</h2>
@@ -43,8 +43,8 @@
 
       <section class="scene" id="s2">
         <h2>인증이 막혀도 접수는 끝난다</h2>
-        <p class="lead">운영해 보니 외부 얼굴 인증이 안 되는 경우가 있었습니다. 오류 화면에서 돌아가 면허증 사진을 직접 올릴 수 있게 했습니다.</p>
-        <div class="stage"><div class="phone"><img src="../assets/case/intake-error.jpg" width="722" height="1540" alt="외부 인증 오류와 다른 방법 링크" loading="lazy" /></div><div class="phone"><img src="../assets/case/intake-choice.jpg" width="715" height="1538" alt="인증 방법 선택" loading="lazy" /></div></div><dl class="pick"><div><dt>안 고른 것</dt><dd>자동 인증만 두기. 실패한 고객은 다시 전화하게 된다</dd></div><div class="on"><dt>고른 것</dt><dd>자동과 직접 업로드 중 선택. 검증은 지키고 길은 열어 둔다</dd></div></dl>
+        <p class="lead">운영해 보니 외부 얼굴 인증이 안 되는 경우가 있었습니다. 인증이 되면 그대로 검증까지 끝내고, 안 되면 면허증 사진으로 접수를 마치게 했습니다. 사진으로 들어온 건은 직원이 어드민에서 확인합니다.</p>
+        <div class="stage"><div class="phone"><img src="../assets/case/intake-error.jpg" width="722" height="1540" alt="외부 인증 오류와 다른 방법 링크" loading="lazy" /></div><div class="phone"><img src="../assets/case/intake-choice.jpg" width="715" height="1538" alt="인증 방법 선택" loading="lazy" /></div></div><dl class="pick"><div><dt>안 고른 것</dt><dd>인증을 통과해야만 다음 단계로. 실패한 고객은 다시 전화하게 된다</dd></div><div class="on"><dt>고른 것</dt><dd>되면 자동 검증, 안 되면 사진으로 접수. 확인은 직원이 어드민에서</dd></div></dl>
       </section>
 
       <section class="scene" id="s3">
